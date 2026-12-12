@@ -108,28 +108,25 @@ MongoDB
 ## Application Screenshots
 
 ### 1. Dashboard
-
-![Dashboard]
 ![alt text](frontend/src/screenshots/Edashboard.png)
 
 ### 2. Add Employee
-
-![Add Employee]![alt text](frontend/src/screenshots/addEmployee.png)
+![alt text](frontend/src/screenshots/addEmployee.png)
 
 ### 3. Employee Directory
 
-![Employee Directory]![alt text](frontend/src/screenshots/employeedirecrtory.png)
+![alt text](frontend/src/screenshots/employeedirecrtory.png)
 
 ### 4. Search and Filter
 
-![Search and Filter]![alt text](frontend/src/screenshots/searchandfilter.png)
+![alt text](frontend/src/screenshots/searchandfilter.png)
 
 ### 5. Edit Employee
 ![alt text](frontend/src/screenshots/Editemployee.png)
 
 ### 6. Delete Employee
 
-![Delete Employee]![alt text](frontend/src/screenshots/Editemployee.png)
+![alt text](frontend/src/screenshots/Editemployee.png)
 
 ## Testing
 
@@ -196,7 +193,7 @@ After deployment, test the major application features, including:
 - Filter employees by department.
 - Verify dashboard statistics.
 
-**Testing Status:** Update this section after completing live testing.
+
 
 ## Author
 
