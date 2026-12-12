@@ -171,9 +171,9 @@ The suggested improvements were reviewed, and the application features were test
 
 ## Live Application
 
-- **Live Demo:** Add your deployed frontend URL here.
-- **GitHub Repository:** Add your public GitHub repository URL here.
-- **Backend API:** Add your deployed backend URL here.
+- **Live Demo:https://employee-management-system-flg9.onrender.com
+- **GitHub Repository:**https://github.com/chetukuriajay-sudo/Employee-Management-System.git
+**Backend API**:https://employee-management-system-gamma-jet-24.vercel.app/
 
 ## Deployment
 
