@@ -173,9 +173,11 @@ The suggested improvements were reviewed, and the application features were test
 
 ## Live Application
 
-- **Live Demo:** https://employee-management-system-flg9.onrender.com
+
+- **Live Demo:** ** https://employee-management-system-gamma-jet-24.vercel.app/
 - **GitHub Repository:** https://github.com/chetukuriajay-sudo/Employee-Management-System.git
-- **Backend:** https://employee-management-system-gamma-jet-24.vercel.app/
+- **Backend:** https://employee-management-system-flg9.onrender.com
+
 
 ## Deployment
 
