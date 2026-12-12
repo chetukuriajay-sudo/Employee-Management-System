@@ -146,7 +146,7 @@ The EmployEase application was manually tested to verify its main features and f
 - Filter employees by department.
 - Verify employee count and department count.
 - Validate required employee form inputs.
-- Refresh the application and verify saved employee records.
+
 
 ### Testing Result
 
