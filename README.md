@@ -33,7 +33,7 @@ It helps organizations manage employee information through a simple and attracti
 ### Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/chetukuriajay-sudo/Employee-Management-System.git
 cd employee-management-system
 ```
 
