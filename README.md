@@ -16,7 +16,7 @@ It helps organizations manage employee information through a simple and attracti
 - Filter employees by department.
 - View total employee count.
 - View the number of departments.
-- Display employee details including name, email, phone, department, and salary.
+- Display employee details, including name, email, phone, department, and salary.
 - Store employee information in MongoDB.
 - Validate required employee form inputs.
 - Responsive and user-friendly dashboard.
@@ -30,14 +30,14 @@ It helps organizations manage employee information through a simple and attracti
 
 ## Installation and Setup
 
-### Clone the Repository
+### 1. Clone the Repository
 
 ```bash
 git clone https://github.com/chetukuriajay-sudo/Employee-Management-System.git
-cd employee-management-system
+cd Employee-Management-System
 ```
 
-### Backend Setup
+### 2. Backend Setup
 
 ```bash
 cd backend
@@ -51,13 +51,13 @@ PORT=5000
 MONGO_URI=your_mongodb_connection_string
 ```
 
-Start the backend:
+Start the backend server:
 
 ```bash
 npm run dev
 ```
 
-### Frontend Setup
+### 3. Frontend Setup
 
 Open another terminal:
 
@@ -108,25 +108,28 @@ MongoDB
 ## Application Screenshots
 
 ### 1. Dashboard
-![alt text](frontend/src/screenshots/Edashboard.png)
+
+![Dashboard](frontend/src/screenshots/Edashboard.png)
 
 ### 2. Add Employee
-![alt text](frontend/src/screenshots/addEmployee.png)
+
+![Add Employee](frontend/src/screenshots/addEmployee.png)
 
 ### 3. Employee Directory
 
-![alt text](frontend/src/screenshots/employeedirecrtory.png)
+![Employee Directory](frontend/src/screenshots/employeedirecrtory.png)
 
 ### 4. Search and Filter
 
-![alt text](frontend/src/screenshots/searchandfilter.png)
+![Search and Filter](frontend/src/screenshots/searchandfilter.png)
 
 ### 5. Edit Employee
-![alt text](frontend/src/screenshots/Editemployee.png)
+
+![Edit Employee](frontend/src/screenshots/Editemployee.png)
 
 ### 6. Delete Employee
 
-![alt text](frontend/src/screenshots/Editemployee.png)
+![Delete Employee](frontend/src/screenshots/Editemployee.png)
 
 ## Testing
 
@@ -143,7 +146,6 @@ The EmployEase application was manually tested to verify its main features and f
 - Filter employees by department.
 - Verify employee count and department count.
 - Validate required employee form inputs.
-
 
 ### Testing Result
 
@@ -171,11 +173,9 @@ The suggested improvements were reviewed, and the application features were test
 
 ## Live Application
 
-- **Live Demo:**https://employee-management-system-flg9.onrender.com
-
-- **GitHub Repository:**https://github.com/chetukuriajay-sudo/Employee-Management-System.git
-
-**Backend API**:https://employee-management-system-gamma-jet-24.vercel.app/
+- **Live Demo:** https://employee-management-system-flg9.onrender.com
+- **GitHub Repository:** https://github.com/chetukuriajay-sudo/Employee-Management-System.git
+- **Backend:** https://employee-management-system-gamma-jet-24.vercel.app/
 
 ## Deployment
 
@@ -195,10 +195,8 @@ After deployment, test the major application features, including:
 - Filter employees by department.
 - Verify dashboard statistics.
 
-
-
 ## Author
 
 **Ajay Kumar**
 
-- GitHub:https://github.com/chetukuriajay-sudo
+- **GitHub:** https://github.com/chetukuriajay-sudo
