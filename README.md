@@ -109,19 +109,20 @@ MongoDB
 
 ### 1. Dashboard
 
-![Dashboard](src/screenshots/Edashboard.png)
+![Dashboard]
+![alt text](frontend/src/screenshots/Edashboard.png)
 
 ### 2. Add Employee
 
-![Add Employee](src/screenshots/addEmployee.png)
+![Add Employee]![alt text](frontend/src/screenshots/addEmployee.png)
 
 ### 3. Employee Directory
 
-![Employee Directory](src/screenshots/employeedirecrtory.png)
+![Employee Directory]![alt text](frontend/src/screenshots/employeedirecrtory.png)
 
 ### 4. Search and Filter
 
-![Search and Filter](src/screenshots/searchandfilter.png)
+![Search and Filter]![alt text](frontend/src/screenshots/searchandfilter.png)
 
 ### 5. Edit Employee
 
@@ -129,7 +130,7 @@ MongoDB
 
 ### 6. Delete Employee
 
-![Delete Employee](src/screenshots/delete.png)
+![Delete Employee]![alt text](frontend/src/screenshots/Editemployee.png)
 
 ## Testing
 
