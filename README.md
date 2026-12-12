@@ -125,8 +125,7 @@ MongoDB
 ![Search and Filter]![alt text](frontend/src/screenshots/searchandfilter.png)
 
 ### 5. Edit Employee
-
-![Edit Employee](src/screenshots/Editemployee.png)
+![alt text](frontend/src/screenshots/Editemployee.png)
 
 ### 6. Delete Employee
 
